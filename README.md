@@ -41,9 +41,9 @@ It uses only Apple's own built-in disk image tools (`hdiutil`). Nothing extra is
 
 Get the newest version from the [**Releases page**](https://github.com/dead-user-xoxo/Secure-Folder/releases/latest).
 
-| Your Mac | Download |
+| Supported Mac| Download |
 |---|---|
-| Apple silicon (M1, M2, M3, M4 and newer) | `Secure Folder V1 ARM.DMG` |
+| Apple silicon | `Secure Folder V1 ARM.DMG` |
 | Intel | `Secure Folder V1 X86.DMG` |
 
 Not sure which you have? Click the Apple menu › **About This Mac**. "Chip: Apple M…" means Apple silicon; "Processor: Intel" means Intel.
