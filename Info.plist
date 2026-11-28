@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>Secure Folder</string>
+    <key>CFBundleDisplayName</key>
+    <string>Secure Folder</string>
+    <key>CFBundleIdentifier</key>
+    <string>app.securefolder.SecureFolder</string>
+    <key>CFBundleExecutable</key>
+    <string>SecureFolder</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.utilities</string>
+    <key>NSHumanReadableCopyright</key>
+    <string>MIT License. Secure Folder contributors.</string>
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSSupportsAutomaticGraphicsSwitching</key>
+    <true/>
+    <key>NSDesktopFolderUsageDescription</key>
+    <string>Secure Folder needs access to encrypt folders on your Desktop and save images there.</string>
+    <key>NSDocumentsFolderUsageDescription</key>
+    <string>Secure Folder needs access to encrypt folders in Documents and save images there.</string>
+    <key>NSDownloadsFolderUsageDescription</key>
+    <string>Secure Folder needs access to encrypt folders in Downloads and save images there.</string>
+    <key>NSRemovableVolumesUsageDescription</key>
+    <string>Secure Folder needs access to encrypt folders on external drives and save images there.</string>
+    <key>NSNetworkVolumesUsageDescription</key>
+    <string>Secure Folder needs access to encrypt folders on network drives and save images there.</string>
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsLocalNetworking</key>
+        <true/>
+    </dict>
+</dict>
+</plist>
