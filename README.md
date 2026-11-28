@@ -88,5 +88,5 @@ Each time it opens, the app checks this repo's latest release. If a newer versio
 <div align="center">
 Made with SwiftUI · No tracking · No accounts · MIT License
 
-See [CHANGELOG](Info/CHANGELOG.md) · [PRIVACY](Info/PRIVACY.md) · [SECURITY](Info/SECURITY.md) · [CREDITS](Info/CREDITS.md)
+See [CHANGELOG](CHANGELOG.md) · [PRIVACY](PRIVACY.md) · [SECURITY](SECURITY.md) · [CREDITS](CREDITS.md)
 </div>
