@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Info/AppIcon-1024.png" width="128" alt="Secure Folder icon">
+<img src="AppIcon-1024.png" width="128" alt="Secure Folder icon">
 
 # Secure Folder
 
