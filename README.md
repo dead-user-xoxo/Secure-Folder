@@ -43,8 +43,8 @@ Get the newest version from the [**Releases page**](https://github.com/dead-user
 
 | Supported Mac| Download |
 |---|---|
-| Apple silicon | `Secure Folder V1 ARM.DMG` |
-| Intel | `Secure Folder V1 X86.DMG` |
+| Apple silicon | `Secure Folder ARM.DMG` |
+| Intel | `Secure Folder X86.DMG` |
 
 Not sure which you have? Click the Apple menu › **About This Mac**. "Chip: Apple M…" means Apple silicon; "Processor: Intel" means Intel.
 
@@ -55,7 +55,7 @@ Secure Folder is free and not notarised by Apple, so macOS asks you to confirm i
 
 1. Open **Secure Folder** from Applications. macOS says it can't verify it. Click **Done** (or **Cancel**).
 2. Open **System Settings › Privacy & Security**, scroll down, and click **Open Anyway** next to "Secure Folder".
-3. Confirm with your password or Touch ID, then click **Open**.
+3. Confirm with your password/Touch ID, then click **Open**.
 
 On macOS 13 or 14 you can also right-click the app, choose **Open**, then click **Open** again.
 
